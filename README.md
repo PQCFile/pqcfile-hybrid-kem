@@ -38,7 +38,7 @@ The code above solves the hardest bottleneck of RustCrypto `ml-kem 0.3.3`. Howev
 
 To build a closed-source, complete enterprise-grade encryption engine (including **TLV packaging, ML-DSA dual-signatures, and the production GUI**), you must obtain a **Commercial License**. 
 
-👉 **Contact us at [PQCFile.com](https://pqcfile.com) for OEM licensing and enterprise integration.**
+👉 **Contact us at [contact@pqcfile.com](mailto:contact@pqcfile.com)** or visit **[PQCFile.com](https://pqcfile.com)** for OEM licensing.**
 
 ---
 *Quality-driven cryptography. Compliance-aligned deployment.*

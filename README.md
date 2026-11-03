@@ -24,6 +24,14 @@ let dk = <MlKem768 as Kem>::DecapsulationKey::from_expanded(expanded)
     .map_err(|_| HybridCryptoError::InvalidMlKem768SecretKey)?;
 Coupled with a custom HKDF-SHA256 domain separation, we built a production-ready Hybrid KEM engine (ML-KEM 768 + X25519) that runs flawlessly in air-gapped Windows environments.
 
+## Why This Core is Different (Enterprise-Grade Advantages)
+
+*   **✅ Production-Ready**: Not a lab experiment. Built for Windows desktop GUI software handling sensitive local files.
+*   **✅ Air-Gapped & Offline**: Designed for local client-side encryption where no cloud or network connection is allowed.
+*   **✅ Full Hybrid KEM**: Combines ML-KEM-768 with X25519, aligning with **ANSSI/G7 mandatory hybrid encryption** requirements for post-2027 procurement.
+*   **✅ Zero Patch to Upstream**: We don't fork or patch `ml-kem`. We use Rust's type system to work *with* the library, ensuring long-term maintainability.
+*   **✅ Enterprise Engine Ready**: The core logic here is the foundation. The full commercial license includes **TLV packaging**, **ML-DSA dual-signatures**, and a **production GUI shell** for immediate white-label deployment.
+
 ## Enterprise & OEM Licensing
 
 The code above solves the hardest bottleneck of RustCrypto `ml-kem 0.3.3`. However, this repository only provides the core cryptographic bypass and is licensed under **AGPLv3**. 

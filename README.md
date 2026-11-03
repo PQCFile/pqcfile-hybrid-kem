@@ -22,6 +22,8 @@ let expanded = (&mlkem_sk_bytes[..])
 
 let dk = <MlKem768 as Kem>::DecapsulationKey::from_expanded(expanded)
     .map_err(|_| HybridCryptoError::InvalidMlKem768SecretKey)?;
+```
+
 Coupled with a custom HKDF-SHA256 domain separation, we built a production-ready Hybrid KEM engine (ML-KEM 768 + X25519) that runs flawlessly in air-gapped Windows environments.
 
 ## Why This Core is Different (Enterprise-Grade Advantages)

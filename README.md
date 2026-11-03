@@ -26,10 +26,11 @@ Coupled with a custom HKDF-SHA256 domain separation, we built a production-ready
 
 ## Enterprise & OEM Licensing
 
-This repository provides the **cryptographic core**. It does not include the TLV packaging, ML-DSA dual-signature logic, or the production GUI.
+The code above solves the hardest bottleneck of RustCrypto `ml-kem 0.3.3`. However, this repository only provides the core cryptographic bypass and is licensed under **AGPLv3**. 
 
-If you need the **full Air-Gapped Enterprise Engine** (Windows `.exe`) for white-labeling (OEM) or ANSSI/G7 compliance, you must obtain a **Commercial License**.
+To build a closed-source, complete enterprise-grade encryption engine (including **TLV packaging, ML-DSA dual-signatures, and the production GUI**), you must obtain a **Commercial License**. 
 
-👉 **Visit [PQCFile.com](https://pqcfile.com) for OEM Pricing (Starting at €15,000).**
+👉 **Contact us at [PQCFile.com](https://pqcfile.com) for OEM licensing and enterprise integration.**
 
-*Respecting the core. Perfecting the deployment.*
+---
+*Quality-driven cryptography. Compliance-aligned deployment.*
